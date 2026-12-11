@@ -1,0 +1,3 @@
+{ "name": "bheeshma-feed-proto", "private": true, "type": "module", "version": "0.1.0",
+  "scripts": { "test": "node test/run.mjs", "deploy": "wrangler deploy" },
+  "devDependencies": { "wrangler": "^4.0.0" } }

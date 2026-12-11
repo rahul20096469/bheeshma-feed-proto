@@ -1,0 +1,8 @@
+{
+  "name": "bheeshma-feed-proto",
+  "main": "src/index.js",
+  "compatibility_date": "2025-11-01",
+  "durable_objects": { "bindings": [ { "name": "FEED_HUB", "class_name": "FeedHub" } ] },
+  "migrations": [ { "tag": "v1", "new_sqlite_classes": [ "FeedHub" ] } ],
+  "observability": { "enabled": false }
+}
